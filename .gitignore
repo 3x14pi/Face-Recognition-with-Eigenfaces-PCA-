@@ -1,0 +1,9 @@
+# macOS
+.DS_Store
+
+# MATLAB autosave and temp
+*.asv
+*.m~
+
+# Optional generated images/exports
+*.fig
